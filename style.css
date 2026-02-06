@@ -1,0 +1,22 @@
+html{
+    text-align: center;
+    font-weight: bold;
+    font-size: x-large;
+   
+}
+
+#output{
+   border: black solid;
+   border-radius: 20;
+   padding: 50px auto;
+   font-size: 60px
+}
+
+button{
+    padding: 40px;
+}
+
+
+
+
+
